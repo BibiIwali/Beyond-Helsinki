@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beyond Helsinki | Contact</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+    <a class="logo" href="index.html">Beyond Helsinki</a>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="experiences.html">Experiences</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+</header>
+<main>
+ <section class="page-intro">
+        <h1>Plan Your Next Adventure</h1>
+        <p>We would love to hear about your travel interests.</p>
+    </section>
+
+    <section class="contact-section">
+        <h2>Get in Touch</h2>
+
+        <form class="contact-form">
+
+            <label for="name">Full name</label>
+            <input type="text" id="name" 
+                placeholder="Enter your name" required>
+
+            <label for="email">Email address</label>
+            <input type="email" id="email" 
+                placeholder="Enter your email" required>
+
+            <label for="season">Preferred season</label>
+            <select id="season" required>
+                <option value="">Select a season</option>
+                <option value="spring">Spring</option>
+                <option value="summer">Summer</option>
+                <option value="autumn">Autumn</option>
+                <option value="winter">Winter</option>
+            </select>
+
+            <label for="message">Your message</label>
+            <textarea id="message" rows="5"
+                placeholder="Tell us about your ideal adventure..."
+                required></textarea>
+
+           <button type="button" class="btn" disabled>
+               Send message (Demo)
+           </button>
+
+            <p>This is a demonstration form for a student project.
+                Messages are not delivered.</p>
+
+        </form>
+    </section>
+</main>
+<footer>
+    <p>Beyond Helsinki – Finland Through the Seasons</p>
+    <p>&copy; 2026 Beyond Helsinki</p>
+</footer>
+
+    
+</body>
+</html>
